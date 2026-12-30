@@ -1,0 +1,86 @@
+﻿.blue {
+    color: #3478b8;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    background-color: #0e2337;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    display: block;
+    padding: 5px 0;
+}
+
+.navbar a:hover {
+    background-color: #070e1e;
+}
+
+.navbar li {
+    flex: 1;
+    text-align: center;
+    border-right: 1px solid white;
+}
+
+.navbar li:last-child {
+    border-right: none;
+}
+
+main {
+    background-image: url('network_pic.jpg');
+    background-size: cover;
+    color: white;
+    padding: 50px;
+}
+
+/* لتوسيط العنوان داخل main */
+main h2 {
+    text-align: center;
+}
+
+
+.box {
+    border: 2px solid black;
+    font-size: 18px;
+    padding: 20px;
+    margin: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #0e2337;
+    color: white;
+}
+
+#b1 {
+    background-color: #547a9e;
+    padding: 20px;
+    color: white;
+}
+
+#b2 {
+    background-color: #2e4a6b;
+    padding: 20px;
+    color: white;
+}
+
+#b2 a {
+    font-weight: bold;
+    color: #021530;
+    transition: color 0.2s ease;
+}
